@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.env.local
+# raw Mixamo FBX downloads and the converter binary (large, regenerate locally)
+assets-src/
+tools/fbx2gltf/

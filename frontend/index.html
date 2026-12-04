@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support HQ Office</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<script>try{const m=localStorage.getItem('hq-theme');if(m)document.documentElement.dataset.theme=m}catch(e){}</script>
+</head>
+<body>
+<header class="top">
+  <h1>Support HQ</h1>
+  <div class="stats" aria-live="polite">
+    <div><b id="sChats">0</b>chats handled</div>
+    <div><b id="sAvg">–</b>avg resolve</div>
+    <div><b id="sJobs">0</b>desk jobs</div>
+    <div><b id="sHum">0</b>human handoffs</div>
+  </div>
+  <div class="seg" role="group" aria-label="Animation speed">
+    <button id="sp1" aria-pressed="true">1×</button><button id="sp2" aria-pressed="false">2×</button><button id="spS" aria-pressed="false">Skip animation</button>
+  </div>
+  <button id="theme" class="themebtn" type="button" aria-label="Switch to dark mode"><span aria-hidden="true"></span><b>Dark</b></button>
+</header>
+<main>
+  <section class="panel chat" aria-label="Customer chat">
+    <h2>Customer chat</h2>
+    <div id="msgs" aria-live="polite"></div>
+    <div class="chips" id="presets"></div>
+    <form id="f"><input id="q" autocomplete="off" placeholder="Where is my order #4821?" aria-label="Your question"><button class="send" type="submit">Send</button></form>
+  </section>
+  <section class="stage">
+    <div id="office">
+      <div id="labels"></div>
+      <div class="tools"><button id="cine" aria-pressed="true">Cinematic</button><button id="follow" aria-pressed="false">Follow manager</button><button id="qual" aria-pressed="true">High quality</button><button id="reset">Reset view</button></div>
+      <div id="loading"><div><p>Building the office…</p><span><i></i></span><small><b>0</b> files loaded</small></div></div>
+      <div class="legend" id="legend"></div>
+    </div>
+    <ol id="tl"><li>Query arrives</li><li>Manager reads</li><li>Assigns the job</li><li>Agents work</li><li>Answer merged</li></ol>
+  </section>
+  <aside class="panel board" aria-label="Assignments">
+    <h2>Assignments</h2>
+    <ul id="tasks"></ul>
+    <p class="empty" id="noTasks">No jobs yet. Send a question to see the manager hand one out.</p>
+    <h2>Desk inspector</h2>
+    <div id="insp"></div>
+    <p class="note">Click any desk in the office. Orders, amounts and replies are sample data.</p>
+  </aside>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
